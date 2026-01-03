@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1070098961336",
+    "project_id": "tp-pmobile2025-067",
+    "storage_bucket": "tp-pmobile2025-067.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1070098961336:android:418e723f0a8c964453354d",
+        "android_client_info": {
+          "package_name": "com.tp_pmobilee2025"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJNYOAYpWS5uy8C2Befknsc7xPhrG52_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
